@@ -10,8 +10,19 @@
     "type": "git",
     "url": "https://github.com/datuchaa/c4i"
   },
+  "files": [
+    "typescript-config-node.json"
+  ],
   "dependencies": {
-    "c4i-ts-base": "workspace:*"
+    "c4i-ts-base": "workspace:^"
+  },
+  "peerDependencies": {
+    "typescript": "^7.0.0"
+  },
+  "peerDependenciesMeta": {
+    "typescript": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "c4i-prettier": "workspace:*"

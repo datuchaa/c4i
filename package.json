@@ -1,23 +1,21 @@
 {
-  "name": "template-turborepo",
+  "name": "c4i",
   "private": true,
   "type": "module",
   "scripts": {
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "check-types": "turbo run check-types",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
     "changeset": "changeset",
-    "release": "changeset publish --access public"
+    "release": "changeset publish"
   },
-  "packageManager": "pnpm@9.0.0",
+  "packageManager": "pnpm@10.34.9",
   "engines": {
-    "node": ">=18"
-  },
-  "dependencies": {
-    "@actions/exec": "^1.1.1",
-    "@changesets/cli": "^2.29.4"
+    "node": ">=24"
   },
   "devDependencies": {
+    "@actions/exec": "^1.1.1",
+    "@changesets/cli": "^2.29.4",
     "prettier": "^3.5.3",
-    "turbo": "^2.4.4"
+    "turbo": "^2.4.4",
+    "typescript": "^7.0.2"
   }
 }

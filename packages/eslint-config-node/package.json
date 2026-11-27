@@ -8,7 +8,10 @@
     "lint": "eslint . --max-warnings 0"
   },
   "exports": {
-    ".": "./eslint-config-node.js"
+    ".": {
+      "types": "./eslint-config-node.d.ts",
+      "default": "./eslint-config-node.js"
+    }
   },
   "publishConfig": {
     "access": "public"
@@ -25,18 +28,16 @@
     "c4i"
   ],
   "peerDependencies": {
-    "@eslint/js": "^9.0.0",
-    "eslint": "^9.0.0",
-    "eslint-config-prettier": "^10.0.0",
-    "typescript-eslint": "^8.0.0"
+    "eslint": "^9.0.0"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.36.0",
+    "eslint-config-prettier": "^10.1.8",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.55.0"
   },
   "devDependencies": {
-    "@eslint/js": "^9.36.0",
     "c4i-prettier": "workspace:*",
-    "eslint": "^9.36.0",
-    "eslint-config-prettier": "^10.1.8",
-    "typescript": "5.8.2",
-    "typescript-eslint": "^8.55.0",
-    "@types/node": "^22.0.0"
+    "eslint": "^9.36.0"
   }
 }
