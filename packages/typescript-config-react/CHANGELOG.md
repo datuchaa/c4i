@@ -1,5 +1,16 @@
 # c4i-ts-react
 
+## 2.0.0
+
+### Major Changes
+
+- fabe365: Migrate to ts 7
+
+### Patch Changes
+
+- Updated dependencies [fabe365]
+  - c4i-ts-base@3.0.0
+
 ## 1.1.2
 
 ### Patch Changes

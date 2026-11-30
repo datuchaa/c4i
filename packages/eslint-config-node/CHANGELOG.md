@@ -1,5 +1,11 @@
 # c4i-eslint-node
 
+## 3.0.0
+
+### Major Changes
+
+- fabe365: Migrate to ts 7
+
 ## 2.5.0
 
 ### Minor Changes

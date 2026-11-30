@@ -1,5 +1,11 @@
 # c4i-ts-base
 
+## 3.0.0
+
+### Major Changes
+
+- fabe365: Migrate to ts 7
+
 ## 2.2.1
 
 ### Patch Changes
