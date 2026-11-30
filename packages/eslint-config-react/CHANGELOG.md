@@ -1,5 +1,11 @@
 # c4i-eslint-react
 
+## 5.0.0
+
+### Major Changes
+
+- 9f4f403: Migrate configs to TypeScript 7 and isolate TS 6 in eslint packages
+
 ## 4.3.0
 
 ### Minor Changes
