@@ -1,5 +1,11 @@
 # c4i-prettier-config-base
 
+## 2.0.1
+
+### Patch Changes
+
+- Fix workspace deps
+
 ## 2.0.0
 
 ### Major Changes

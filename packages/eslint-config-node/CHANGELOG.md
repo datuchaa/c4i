@@ -1,5 +1,11 @@
 # c4i-eslint-node
 
+## 3.0.1
+
+### Patch Changes
+
+- Fix workspace deps
+
 ## 3.0.0
 
 ### Major Changes

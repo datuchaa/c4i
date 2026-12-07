@@ -1,5 +1,13 @@
 # c4i-ts-node
 
+## 2.0.1
+
+### Patch Changes
+
+- Fix workspace deps
+- Updated dependencies
+  - c4i-ts-base@3.0.1
+
 ## 2.0.0
 
 ### Major Changes

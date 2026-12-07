@@ -1,5 +1,11 @@
 # c4i-eslint-react
 
+## 5.0.1
+
+### Patch Changes
+
+- Fix workspace deps
+
 ## 5.0.0
 
 ### Major Changes
